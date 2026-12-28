@@ -1,0 +1,31 @@
+{
+  "base": "weights/yolo26n.pt",
+  "out": "weights/yolo26n-mobilenetv3.pt",
+  "seed": 0,
+  "imgsz_checked": 640,
+  "params_original": 2572280,
+  "params": 1975984,
+  "params_delta_pct": -23.182,
+  "params_trainable": 1975984,
+  "flops_g": 4.904074304,
+  "out_shapes": [
+    [
+      1,
+      84,
+      8400
+    ],
+    null
+  ],
+  "elapsed_s": 1.48,
+  "backbone": [
+    "Conv2dNormActivation(3->16,k3,s2,HS)",
+    "InvertedResidual(16->24,exp32,k3,s2)",
+    "InvertedResidual(24->32,exp48,k3,s1)",
+    "InvertedResidual(32->48,exp96,k5,s2)",
+    "InvertedResidual(48->128,exp96,k3,s1,SE) [P3]",
+    "InvertedResidual(128->96,exp128,k3,s2)",
+    "InvertedResidual(96->128,exp192,k3,s1,SE) [P4]",
+    "InvertedResidual(128->192,exp256,k3,s2)",
+    "InvertedResidual(192->256,exp256,k3,s1,SE) [P5]"
+  ]
+}

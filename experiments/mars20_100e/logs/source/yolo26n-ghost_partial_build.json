@@ -1,0 +1,47 @@
+{
+  "kind": "ghost_partial",
+  "base": "weights/yolo26n.pt",
+  "source_full_variant": "weights/yolo26n-ghost.pt",
+  "out": "weights/yolo26n-ghost-partial.pt",
+  "params": 2102536,
+  "params_base": 2572280,
+  "params_delta_pct": -18.262,
+  "flops_g": 5.5684608,
+  "layers_0_4_identical_to_base": true,
+  "layer_types_0_10": [
+    "Conv",
+    "Conv",
+    "C3k2",
+    "Conv",
+    "C3k2",
+    "GhostConv",
+    "C3Ghost",
+    "GhostConv",
+    "C3Ghost",
+    "SPPF",
+    "C2PSA"
+  ],
+  "layer_params_0_10": [
+    464,
+    4672,
+    6640,
+    36992,
+    26080,
+    75584,
+    36720,
+    151168,
+    143072,
+    164608,
+    249728
+  ],
+  "out_shapes": [
+    [
+      1,
+      84,
+      8400
+    ],
+    null
+  ],
+  "elapsed_s": 1.6,
+  "note": "layers 0-4 keep base COCO weights; layers 5-8 come from full lightweight variant (random at build time); layers 9-23 keep base COCO weights. Needs finetune_partial.py."
+}

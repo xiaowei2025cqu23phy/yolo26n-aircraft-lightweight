@@ -1,0 +1,12 @@
+{
+  "base": "weights/yolo26n.pt",
+  "out": "weights/yolo26n-ghost.pt",
+  "params_original": 2572280,
+  "params": 2086400,
+  "params_delta_pct": -18.889,
+  "params_trainable": 2086400,
+  "flops_g": 5.3315072,
+  "transferred_keys": 540,
+  "total_keys": 750,
+  "note": "backbone layers 0-8 are newly initialised; layers 9-23 inherit YOLO26n pretrained weights"
+}

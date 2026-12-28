@@ -1,0 +1,101 @@
+comparison,lhs,rhs,class_id,class,val_images,val_boxes,lhs_AP50,rhs_AP50,delta_AP50_pp,lhs_json,rhs_json,counts
+Ghost 部分减整段,ghost_partial_m100,ghost_m100,0,SU-35,4,24,0.6010,0.4659,+13.51,logs/mars20_ghost_partial_m100.json,logs/mars20_ghost_m100.json,../../data/label_counts.json
+Ghost 部分减整段,ghost_partial_m100,ghost_m100,1,C-130,20,116,0.8918,0.6869,+20.49,logs/mars20_ghost_partial_m100.json,logs/mars20_ghost_m100.json,../../data/label_counts.json
+Ghost 部分减整段,ghost_partial_m100,ghost_m100,2,C-17,17,71,0.9194,0.8068,+11.26,logs/mars20_ghost_partial_m100.json,logs/mars20_ghost_m100.json,../../data/label_counts.json
+Ghost 部分减整段,ghost_partial_m100,ghost_m100,3,C-5,10,43,0.7527,0.6317,+12.10,logs/mars20_ghost_partial_m100.json,logs/mars20_ghost_m100.json,../../data/label_counts.json
+Ghost 部分减整段,ghost_partial_m100,ghost_m100,4,F-16,16,69,0.8998,0.6473,+25.25,logs/mars20_ghost_partial_m100.json,logs/mars20_ghost_m100.json,../../data/label_counts.json
+Ghost 部分减整段,ghost_partial_m100,ghost_m100,5,TU160,3,11,0.4994,0.5971,-9.77,logs/mars20_ghost_partial_m100.json,logs/mars20_ghost_m100.json,../../data/label_counts.json
+Ghost 部分减整段,ghost_partial_m100,ghost_m100,6,E-3,9,51,0.9609,0.8834,+7.75,logs/mars20_ghost_partial_m100.json,logs/mars20_ghost_m100.json,../../data/label_counts.json
+Ghost 部分减整段,ghost_partial_m100,ghost_m100,7,B-52,7,37,0.6851,0.4903,+19.48,logs/mars20_ghost_partial_m100.json,logs/mars20_ghost_m100.json,../../data/label_counts.json
+Ghost 部分减整段,ghost_partial_m100,ghost_m100,8,P-3C,4,12,0.8377,0.5997,+23.80,logs/mars20_ghost_partial_m100.json,logs/mars20_ghost_m100.json,../../data/label_counts.json
+Ghost 部分减整段,ghost_partial_m100,ghost_m100,9,B-1B,9,55,0.8431,0.7792,+6.39,logs/mars20_ghost_partial_m100.json,logs/mars20_ghost_m100.json,../../data/label_counts.json
+Ghost 部分减整段,ghost_partial_m100,ghost_m100,10,E-8,10,25,0.8134,0.6317,+18.17,logs/mars20_ghost_partial_m100.json,logs/mars20_ghost_m100.json,../../data/label_counts.json
+Ghost 部分减整段,ghost_partial_m100,ghost_m100,11,TU-22,6,14,0.7854,0.3212,+46.42,logs/mars20_ghost_partial_m100.json,logs/mars20_ghost_m100.json,../../data/label_counts.json
+Ghost 部分减整段,ghost_partial_m100,ghost_m100,12,F-15,12,74,0.7546,0.5605,+19.41,logs/mars20_ghost_partial_m100.json,logs/mars20_ghost_m100.json,../../data/label_counts.json
+Ghost 部分减整段,ghost_partial_m100,ghost_m100,13,KC-135,27,107,0.9252,0.7567,+16.85,logs/mars20_ghost_partial_m100.json,logs/mars20_ghost_m100.json,../../data/label_counts.json
+Ghost 部分减整段,ghost_partial_m100,ghost_m100,14,F-22,3,19,0.6797,0.2938,+38.59,logs/mars20_ghost_partial_m100.json,logs/mars20_ghost_m100.json,../../data/label_counts.json
+Ghost 部分减整段,ghost_partial_m100,ghost_m100,15,FA-18,13,134,0.8482,0.7500,+9.82,logs/mars20_ghost_partial_m100.json,logs/mars20_ghost_m100.json,../../data/label_counts.json
+Ghost 部分减整段,ghost_partial_m100,ghost_m100,16,TU-95,12,35,0.6102,0.5528,+5.74,logs/mars20_ghost_partial_m100.json,logs/mars20_ghost_m100.json,../../data/label_counts.json
+Ghost 部分减整段,ghost_partial_m100,ghost_m100,17,KC-10,4,12,0.6116,0.1400,+47.16,logs/mars20_ghost_partial_m100.json,logs/mars20_ghost_m100.json,../../data/label_counts.json
+Ghost 部分减整段,ghost_partial_m100,ghost_m100,18,SU-34,6,15,0.4181,0.5549,-13.68,logs/mars20_ghost_partial_m100.json,logs/mars20_ghost_m100.json,../../data/label_counts.json
+Ghost 部分减整段,ghost_partial_m100,ghost_m100,19,SU-24,2,6,0.0318,0.0057,+2.61,logs/mars20_ghost_partial_m100.json,logs/mars20_ghost_m100.json,../../data/label_counts.json
+MobileNetV3 部分减整段,mbv3_partial_m100,mbv3_m100,0,SU-35,4,24,0.6523,0.3573,+29.50,logs/mars20_mbv3_partial_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 部分减整段,mbv3_partial_m100,mbv3_m100,1,C-130,20,116,0.8922,0.6386,+25.36,logs/mars20_mbv3_partial_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 部分减整段,mbv3_partial_m100,mbv3_m100,2,C-17,17,71,0.9134,0.6684,+24.50,logs/mars20_mbv3_partial_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 部分减整段,mbv3_partial_m100,mbv3_m100,3,C-5,10,43,0.7585,0.5489,+20.96,logs/mars20_mbv3_partial_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 部分减整段,mbv3_partial_m100,mbv3_m100,4,F-16,16,69,0.8760,0.6443,+23.17,logs/mars20_mbv3_partial_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 部分减整段,mbv3_partial_m100,mbv3_m100,5,TU160,3,11,0.5947,0.9396,-34.49,logs/mars20_mbv3_partial_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 部分减整段,mbv3_partial_m100,mbv3_m100,6,E-3,9,51,0.9382,0.6024,+33.58,logs/mars20_mbv3_partial_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 部分减整段,mbv3_partial_m100,mbv3_m100,7,B-52,7,37,0.6088,0.4381,+17.07,logs/mars20_mbv3_partial_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 部分减整段,mbv3_partial_m100,mbv3_m100,8,P-3C,4,12,0.7941,0.6949,+9.92,logs/mars20_mbv3_partial_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 部分减整段,mbv3_partial_m100,mbv3_m100,9,B-1B,9,55,0.7776,0.5781,+19.95,logs/mars20_mbv3_partial_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 部分减整段,mbv3_partial_m100,mbv3_m100,10,E-8,10,25,0.8696,0.5128,+35.68,logs/mars20_mbv3_partial_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 部分减整段,mbv3_partial_m100,mbv3_m100,11,TU-22,6,14,0.7576,0.0668,+69.08,logs/mars20_mbv3_partial_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 部分减整段,mbv3_partial_m100,mbv3_m100,12,F-15,12,74,0.7799,0.6040,+17.59,logs/mars20_mbv3_partial_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 部分减整段,mbv3_partial_m100,mbv3_m100,13,KC-135,27,107,0.8978,0.7425,+15.53,logs/mars20_mbv3_partial_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 部分减整段,mbv3_partial_m100,mbv3_m100,14,F-22,3,19,0.6438,0.2694,+37.44,logs/mars20_mbv3_partial_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 部分减整段,mbv3_partial_m100,mbv3_m100,15,FA-18,13,134,0.8599,0.7560,+10.39,logs/mars20_mbv3_partial_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 部分减整段,mbv3_partial_m100,mbv3_m100,16,TU-95,12,35,0.5314,0.5164,+1.50,logs/mars20_mbv3_partial_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 部分减整段,mbv3_partial_m100,mbv3_m100,17,KC-10,4,12,0.2669,0.0660,+20.09,logs/mars20_mbv3_partial_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 部分减整段,mbv3_partial_m100,mbv3_m100,18,SU-34,6,15,0.4243,0.3306,+9.37,logs/mars20_mbv3_partial_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 部分减整段,mbv3_partial_m100,mbv3_m100,19,SU-24,2,6,0.0971,0.0104,+8.67,logs/mars20_mbv3_partial_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+整段 Ghost 减 MobileNetV3,ghost_m100,mbv3_m100,0,SU-35,4,24,0.4659,0.3573,+10.86,logs/mars20_ghost_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+整段 Ghost 减 MobileNetV3,ghost_m100,mbv3_m100,1,C-130,20,116,0.6869,0.6386,+4.83,logs/mars20_ghost_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+整段 Ghost 减 MobileNetV3,ghost_m100,mbv3_m100,2,C-17,17,71,0.8068,0.6684,+13.84,logs/mars20_ghost_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+整段 Ghost 减 MobileNetV3,ghost_m100,mbv3_m100,3,C-5,10,43,0.6317,0.5489,+8.28,logs/mars20_ghost_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+整段 Ghost 减 MobileNetV3,ghost_m100,mbv3_m100,4,F-16,16,69,0.6473,0.6443,+0.30,logs/mars20_ghost_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+整段 Ghost 减 MobileNetV3,ghost_m100,mbv3_m100,5,TU160,3,11,0.5971,0.9396,-34.25,logs/mars20_ghost_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+整段 Ghost 减 MobileNetV3,ghost_m100,mbv3_m100,6,E-3,9,51,0.8834,0.6024,+28.10,logs/mars20_ghost_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+整段 Ghost 减 MobileNetV3,ghost_m100,mbv3_m100,7,B-52,7,37,0.4903,0.4381,+5.22,logs/mars20_ghost_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+整段 Ghost 减 MobileNetV3,ghost_m100,mbv3_m100,8,P-3C,4,12,0.5997,0.6949,-9.52,logs/mars20_ghost_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+整段 Ghost 减 MobileNetV3,ghost_m100,mbv3_m100,9,B-1B,9,55,0.7792,0.5781,+20.11,logs/mars20_ghost_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+整段 Ghost 减 MobileNetV3,ghost_m100,mbv3_m100,10,E-8,10,25,0.6317,0.5128,+11.89,logs/mars20_ghost_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+整段 Ghost 减 MobileNetV3,ghost_m100,mbv3_m100,11,TU-22,6,14,0.3212,0.0668,+25.44,logs/mars20_ghost_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+整段 Ghost 减 MobileNetV3,ghost_m100,mbv3_m100,12,F-15,12,74,0.5605,0.6040,-4.35,logs/mars20_ghost_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+整段 Ghost 减 MobileNetV3,ghost_m100,mbv3_m100,13,KC-135,27,107,0.7567,0.7425,+1.42,logs/mars20_ghost_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+整段 Ghost 减 MobileNetV3,ghost_m100,mbv3_m100,14,F-22,3,19,0.2938,0.2694,+2.44,logs/mars20_ghost_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+整段 Ghost 减 MobileNetV3,ghost_m100,mbv3_m100,15,FA-18,13,134,0.7500,0.7560,-0.60,logs/mars20_ghost_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+整段 Ghost 减 MobileNetV3,ghost_m100,mbv3_m100,16,TU-95,12,35,0.5528,0.5164,+3.64,logs/mars20_ghost_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+整段 Ghost 减 MobileNetV3,ghost_m100,mbv3_m100,17,KC-10,4,12,0.1400,0.0660,+7.40,logs/mars20_ghost_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+整段 Ghost 减 MobileNetV3,ghost_m100,mbv3_m100,18,SU-34,6,15,0.5549,0.3306,+22.43,logs/mars20_ghost_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+整段 Ghost 减 MobileNetV3,ghost_m100,mbv3_m100,19,SU-24,2,6,0.0057,0.0104,-0.47,logs/mars20_ghost_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+部分 Ghost 减 MobileNetV3,ghost_partial_m100,mbv3_partial_m100,0,SU-35,4,24,0.6010,0.6523,-5.13,logs/mars20_ghost_partial_m100.json,logs/mars20_mbv3_partial_m100.json,../../data/label_counts.json
+部分 Ghost 减 MobileNetV3,ghost_partial_m100,mbv3_partial_m100,1,C-130,20,116,0.8918,0.8922,-0.04,logs/mars20_ghost_partial_m100.json,logs/mars20_mbv3_partial_m100.json,../../data/label_counts.json
+部分 Ghost 减 MobileNetV3,ghost_partial_m100,mbv3_partial_m100,2,C-17,17,71,0.9194,0.9134,+0.60,logs/mars20_ghost_partial_m100.json,logs/mars20_mbv3_partial_m100.json,../../data/label_counts.json
+部分 Ghost 减 MobileNetV3,ghost_partial_m100,mbv3_partial_m100,3,C-5,10,43,0.7527,0.7585,-0.58,logs/mars20_ghost_partial_m100.json,logs/mars20_mbv3_partial_m100.json,../../data/label_counts.json
+部分 Ghost 减 MobileNetV3,ghost_partial_m100,mbv3_partial_m100,4,F-16,16,69,0.8998,0.8760,+2.38,logs/mars20_ghost_partial_m100.json,logs/mars20_mbv3_partial_m100.json,../../data/label_counts.json
+部分 Ghost 减 MobileNetV3,ghost_partial_m100,mbv3_partial_m100,5,TU160,3,11,0.4994,0.5947,-9.53,logs/mars20_ghost_partial_m100.json,logs/mars20_mbv3_partial_m100.json,../../data/label_counts.json
+部分 Ghost 减 MobileNetV3,ghost_partial_m100,mbv3_partial_m100,6,E-3,9,51,0.9609,0.9382,+2.27,logs/mars20_ghost_partial_m100.json,logs/mars20_mbv3_partial_m100.json,../../data/label_counts.json
+部分 Ghost 减 MobileNetV3,ghost_partial_m100,mbv3_partial_m100,7,B-52,7,37,0.6851,0.6088,+7.63,logs/mars20_ghost_partial_m100.json,logs/mars20_mbv3_partial_m100.json,../../data/label_counts.json
+部分 Ghost 减 MobileNetV3,ghost_partial_m100,mbv3_partial_m100,8,P-3C,4,12,0.8377,0.7941,+4.36,logs/mars20_ghost_partial_m100.json,logs/mars20_mbv3_partial_m100.json,../../data/label_counts.json
+部分 Ghost 减 MobileNetV3,ghost_partial_m100,mbv3_partial_m100,9,B-1B,9,55,0.8431,0.7776,+6.55,logs/mars20_ghost_partial_m100.json,logs/mars20_mbv3_partial_m100.json,../../data/label_counts.json
+部分 Ghost 减 MobileNetV3,ghost_partial_m100,mbv3_partial_m100,10,E-8,10,25,0.8134,0.8696,-5.62,logs/mars20_ghost_partial_m100.json,logs/mars20_mbv3_partial_m100.json,../../data/label_counts.json
+部分 Ghost 减 MobileNetV3,ghost_partial_m100,mbv3_partial_m100,11,TU-22,6,14,0.7854,0.7576,+2.78,logs/mars20_ghost_partial_m100.json,logs/mars20_mbv3_partial_m100.json,../../data/label_counts.json
+部分 Ghost 减 MobileNetV3,ghost_partial_m100,mbv3_partial_m100,12,F-15,12,74,0.7546,0.7799,-2.53,logs/mars20_ghost_partial_m100.json,logs/mars20_mbv3_partial_m100.json,../../data/label_counts.json
+部分 Ghost 减 MobileNetV3,ghost_partial_m100,mbv3_partial_m100,13,KC-135,27,107,0.9252,0.8978,+2.74,logs/mars20_ghost_partial_m100.json,logs/mars20_mbv3_partial_m100.json,../../data/label_counts.json
+部分 Ghost 减 MobileNetV3,ghost_partial_m100,mbv3_partial_m100,14,F-22,3,19,0.6797,0.6438,+3.59,logs/mars20_ghost_partial_m100.json,logs/mars20_mbv3_partial_m100.json,../../data/label_counts.json
+部分 Ghost 减 MobileNetV3,ghost_partial_m100,mbv3_partial_m100,15,FA-18,13,134,0.8482,0.8599,-1.17,logs/mars20_ghost_partial_m100.json,logs/mars20_mbv3_partial_m100.json,../../data/label_counts.json
+部分 Ghost 减 MobileNetV3,ghost_partial_m100,mbv3_partial_m100,16,TU-95,12,35,0.6102,0.5314,+7.88,logs/mars20_ghost_partial_m100.json,logs/mars20_mbv3_partial_m100.json,../../data/label_counts.json
+部分 Ghost 减 MobileNetV3,ghost_partial_m100,mbv3_partial_m100,17,KC-10,4,12,0.6116,0.2669,+34.47,logs/mars20_ghost_partial_m100.json,logs/mars20_mbv3_partial_m100.json,../../data/label_counts.json
+部分 Ghost 减 MobileNetV3,ghost_partial_m100,mbv3_partial_m100,18,SU-34,6,15,0.4181,0.4243,-0.62,logs/mars20_ghost_partial_m100.json,logs/mars20_mbv3_partial_m100.json,../../data/label_counts.json
+部分 Ghost 减 MobileNetV3,ghost_partial_m100,mbv3_partial_m100,19,SU-24,2,6,0.0318,0.0971,-6.53,logs/mars20_ghost_partial_m100.json,logs/mars20_mbv3_partial_m100.json,../../data/label_counts.json
+MobileNetV3 加 CBAM 减未加,mbv3_cbam_m100,mbv3_m100,0,SU-35,4,24,0.3497,0.3573,-0.76,logs/mars20_mbv3_cbam_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 加 CBAM 减未加,mbv3_cbam_m100,mbv3_m100,1,C-130,20,116,0.6362,0.6386,-0.24,logs/mars20_mbv3_cbam_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 加 CBAM 减未加,mbv3_cbam_m100,mbv3_m100,2,C-17,17,71,0.5277,0.6684,-14.07,logs/mars20_mbv3_cbam_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 加 CBAM 减未加,mbv3_cbam_m100,mbv3_m100,3,C-5,10,43,0.5778,0.5489,+2.89,logs/mars20_mbv3_cbam_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 加 CBAM 减未加,mbv3_cbam_m100,mbv3_m100,4,F-16,16,69,0.5669,0.6443,-7.74,logs/mars20_mbv3_cbam_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 加 CBAM 减未加,mbv3_cbam_m100,mbv3_m100,5,TU160,3,11,0.2225,0.9396,-71.71,logs/mars20_mbv3_cbam_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 加 CBAM 减未加,mbv3_cbam_m100,mbv3_m100,6,E-3,9,51,0.6969,0.6024,+9.45,logs/mars20_mbv3_cbam_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 加 CBAM 减未加,mbv3_cbam_m100,mbv3_m100,7,B-52,7,37,0.4150,0.4381,-2.31,logs/mars20_mbv3_cbam_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 加 CBAM 减未加,mbv3_cbam_m100,mbv3_m100,8,P-3C,4,12,0.6940,0.6949,-0.09,logs/mars20_mbv3_cbam_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 加 CBAM 减未加,mbv3_cbam_m100,mbv3_m100,9,B-1B,9,55,0.5567,0.5781,-2.14,logs/mars20_mbv3_cbam_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 加 CBAM 减未加,mbv3_cbam_m100,mbv3_m100,10,E-8,10,25,0.3122,0.5128,-20.06,logs/mars20_mbv3_cbam_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 加 CBAM 减未加,mbv3_cbam_m100,mbv3_m100,11,TU-22,6,14,0.0753,0.0668,+0.85,logs/mars20_mbv3_cbam_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 加 CBAM 减未加,mbv3_cbam_m100,mbv3_m100,12,F-15,12,74,0.5279,0.6040,-7.61,logs/mars20_mbv3_cbam_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 加 CBAM 减未加,mbv3_cbam_m100,mbv3_m100,13,KC-135,27,107,0.7242,0.7425,-1.83,logs/mars20_mbv3_cbam_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 加 CBAM 减未加,mbv3_cbam_m100,mbv3_m100,14,F-22,3,19,0.3038,0.2694,+3.44,logs/mars20_mbv3_cbam_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 加 CBAM 减未加,mbv3_cbam_m100,mbv3_m100,15,FA-18,13,134,0.7407,0.7560,-1.53,logs/mars20_mbv3_cbam_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 加 CBAM 减未加,mbv3_cbam_m100,mbv3_m100,16,TU-95,12,35,0.4634,0.5164,-5.30,logs/mars20_mbv3_cbam_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 加 CBAM 减未加,mbv3_cbam_m100,mbv3_m100,17,KC-10,4,12,0.0887,0.0660,+2.27,logs/mars20_mbv3_cbam_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 加 CBAM 减未加,mbv3_cbam_m100,mbv3_m100,18,SU-34,6,15,0.5610,0.3306,+23.04,logs/mars20_mbv3_cbam_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json
+MobileNetV3 加 CBAM 减未加,mbv3_cbam_m100,mbv3_m100,19,SU-24,2,6,0.0177,0.0104,+0.73,logs/mars20_mbv3_cbam_m100.json,logs/mars20_mbv3_m100.json,../../data/label_counts.json

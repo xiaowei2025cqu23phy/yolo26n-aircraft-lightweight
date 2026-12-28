@@ -1,0 +1,26 @@
+[info] MS20 fine-tune model=weights/yolo26n.pt name=base_m100 epochs=100 imgsz=640 batch=32 workers=0 fraction=0.25
+Ultralytics 8.4.234 🚀 Python-3.11.4 torch-2.7.1+cpu NPU:0 (Ascend910B3)
+Overriding model.yaml nc=80 with nc=20
+YOLO26n summary: 260 layers, 2,511,600 parameters, 2,511,600 gradients, 5.9 GFLOPs
+Transferred 696/708 items from pretrained weights
+train: Scanning data/mars20_lite/labels/train.cache... 603 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 603/603 74.4Mit/s 0.0s
+val: Scanning data/mars20_lite/labels/val.cache... 150 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 150/150 26.2Mit/s 0.0s
+optimizer: 'optimizer=auto' found, ignoring 'lr0=0.01' and determining best 'optimizer' and 'lr0' automatically...
+optimizer: AdamW(lr=0.000417, momentum=0.9) with parameter groups 114 weight(decay=0.0), 126 weight(decay=0.0005), 126 bias(decay=0.0)
+Logging results to runs/mars20/base_m100
+Starting training for 100 epochs...
+Warning: CAUTION: The operator 'torchvision::nms' is not currently supported on the NPU backend and will fall back to run on the CPU. This may have performance implications.
+WARNING NMS time limit 5.200s exceeded
+WARNING NMS time limit 5.200s exceeded
+100 epochs completed in 1.047 hours.
+Optimizer stripped from runs/mars20/base_m100/weights/last.pt, 5.5MB
+Optimizer stripped from runs/mars20/base_m100/weights/best.pt, 5.5MB
+Validating runs/mars20/base_m100/weights/best.pt...
+Ultralytics 8.4.234 🚀 Python-3.11.4 torch-2.7.1+cpu NPU:0 (Ascend910B3)
+YOLO26n summary (fused): 121 layers, 2,394,352 parameters, 0 gradients, 5.4 GFLOPs
+all        150        930       0.75      0.759      0.823      0.627
+Ultralytics 8.4.234 🚀 Python-3.11.4 torch-2.7.1+cpu NPU:0 (Ascend910B3)
+YOLO26n summary (fused): 121 layers, 2,394,352 parameters, 0 gradients, 5.4 GFLOPs
+val: Scanning data/mars20_lite/labels/val.cache... 150 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 150/150 41.9Mit/s 0.0s
+all        150        930      0.749      0.759      0.822      0.626
+SUMMARY {"run": "base_m100", "model": "weights/yolo26n.pt", "data": "data/mars20_lite/mars20_lite.yaml", "epochs": 100, "imgsz": 640, "batch": 32, "fraction": 0.25, "seed": 0, "amp": false, "elapsed_s": 3784.7, "best": "runs/mars20/base_m100/weights/best.pt", "save_dir": "runs/mars20/base_m100", "metrics": {"precision": 0.7492, "recall": 0.759, "mAP50": 0.8217, "mAP50_95": 0.6264, "per_class_mAP50": {"SU-35": 0.8131, "C-130": 0.9343, "C-17": 0.9149, "C-5": 0.778, "F-16": 0.9617, "TU160": 0.9707, "E-3": 0.9957, "B-52": 0.8788, "P-3C": 0.8438, "B-1B": 0.8561, "E-8": 0.8823, "TU-22": 0.9646, "F-15": 0.8489, "KC-135": 0.9643, "F-22": 0.6298, "FA-18": 0.8766, "TU-95": 0.8339, "KC-10": 0.7303, "SU-34": 0.6385, "SU-24": 0.1177}}}

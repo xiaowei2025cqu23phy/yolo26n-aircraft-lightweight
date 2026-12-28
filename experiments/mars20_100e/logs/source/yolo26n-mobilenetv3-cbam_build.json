@@ -1,0 +1,27 @@
+{
+  "src": "weights/yolo26n-mobilenetv3.pt",
+  "out": "weights/yolo26n-mobilenetv3-cbam.pt",
+  "params_before": 1975984,
+  "params_after": 2062742,
+  "params_delta_pct": 4.391,
+  "flops_before_g": 4.904074304,
+  "flops_after_g": 4.907327232,
+  "flops_delta_pct": 0.066,
+  "added": {
+    "16": {
+      "channels": 64,
+      "old_type": "C3k2",
+      "cbam_params": 4258
+    },
+    "19": {
+      "channels": 128,
+      "old_type": "C3k2",
+      "cbam_params": 16610
+    },
+    "22": {
+      "channels": 256,
+      "old_type": "C3k2",
+      "cbam_params": 65890
+    }
+  }
+}

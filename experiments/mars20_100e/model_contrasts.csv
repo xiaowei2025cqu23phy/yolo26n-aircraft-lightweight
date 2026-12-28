@@ -1,0 +1,11 @@
+comparison,lhs,rhs,delta_mAP50_pp,delta_mAP50_95_pp,delta_precision_pp,delta_recall_pp,delta_elapsed_s,lhs_json,rhs_json
+Ghost 整段 减基线,ghost_m100,base_m100,-26.39,-24.58,-11.21,-24.50,-330.2,logs/mars20_ghost_m100.json,logs/mars20_base_m100.json
+MBV3 整段 减基线,mbv3_m100,base_m100,-32.24,-27.42,-19.92,-29.47,+485.7,logs/mars20_mbv3_m100.json,logs/mars20_base_m100.json
+MBV3 + CBAM 减基线,mbv3_cbam_m100,base_m100,-36.88,-31.34,-22.63,-28.58,-1088.6,logs/mars20_mbv3_cbam_m100.json,logs/mars20_base_m100.json
+Ghost 部分 减基线,ghost_partial_m100,base_m100,-10.32,-9.44,+3.27,-13.52,-1295.3,logs/mars20_ghost_partial_m100.json,logs/mars20_base_m100.json
+MBV3 部分 减基线,mbv3_partial_m100,base_m100,-12.50,-10.68,-12.42,-9.41,-997.9,logs/mars20_mbv3_partial_m100.json,logs/mars20_base_m100.json
+Ghost 部分减整段,ghost_partial_m100,ghost_m100,+16.07,+15.14,+14.48,+10.98,-965.1,logs/mars20_ghost_partial_m100.json,logs/mars20_ghost_m100.json
+MobileNetV3 部分减整段,mbv3_partial_m100,mbv3_m100,+19.74,+16.74,+7.50,+20.06,-1483.6,logs/mars20_mbv3_partial_m100.json,logs/mars20_mbv3_m100.json
+整段 Ghost 减 MobileNetV3,ghost_m100,mbv3_m100,+5.85,+2.84,+8.71,+4.97,-815.9,logs/mars20_ghost_m100.json,logs/mars20_mbv3_m100.json
+部分 Ghost 减 MobileNetV3,ghost_partial_m100,mbv3_partial_m100,+2.18,+1.24,+15.69,-4.11,-297.4,logs/mars20_ghost_partial_m100.json,logs/mars20_mbv3_partial_m100.json
+MobileNetV3 加 CBAM 减未加,mbv3_cbam_m100,mbv3_m100,-4.64,-3.92,-2.71,+0.89,-1574.3,logs/mars20_mbv3_cbam_m100.json,logs/mars20_mbv3_m100.json

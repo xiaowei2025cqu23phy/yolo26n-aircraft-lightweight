@@ -1,0 +1,9 @@
+# The Ascend run used Python 3.11.4 and torch 2.7.1+cpu.
+# Install torch_npu==2.7.1.post4 separately on Ascend hosts (see docs/reproduce.md).
+ultralytics==8.4.234
+torch==2.7.1
+torchvision==0.22.1
+numpy
+matplotlib
+Pillow>=9.1
+PyYAML

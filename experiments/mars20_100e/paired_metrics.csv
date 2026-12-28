@@ -1,0 +1,7 @@
+run,status,old_run,mAP50_15e,mAP50_100e,delta_mAP50_pp,mAP50_95_15e,mAP50_95_100e,delta_mAP50_95_pp,precision_15e,precision_100e,delta_precision_pp,recall_15e,recall_100e,delta_recall_pp,old_5plus5plus5_elapsed_s,new_elapsed_s,new_json
+base_m100,已完成,base_e15,0.5398,0.8217,+28.19,0.3938,0.6264,+23.26,0.6878,0.7492,+6.14,0.4807,0.7590,+27.83,501.6,3784.7,logs/mars20_base_m100.json
+ghost_m100,已完成,ghost_e15,0.0680,0.5578,+48.98,0.0366,0.3806,+34.40,0.4204,0.6371,+21.67,0.1428,0.5140,+37.12,488.6,3454.5,logs/mars20_ghost_m100.json
+mbv3_m100,已完成,mbv3_e15,0.0575,0.4993,+44.18,0.0286,0.3522,+32.36,0.4073,0.5500,+14.27,0.1166,0.4643,+34.77,536.8,4270.4,logs/mars20_mbv3_m100.json
+mbv3_cbam_m100,已完成,mbv3_cbam_e15,0.0571,0.4529,+39.58,0.0290,0.3130,+28.40,0.3643,0.5229,+15.86,0.1310,0.4732,+34.22,651.7,2696.1,logs/mars20_mbv3_cbam_m100.json
+ghost_partial_m100,已完成,ghost_partial_e15,0.1679,0.7185,+55.06,0.1208,0.5320,+41.12,0.2560,0.7819,+52.59,0.2225,0.6238,+40.13,419.4,2489.4,logs/mars20_ghost_partial_m100.json
+mbv3_partial_m100,已完成,mbv3_partial_e15,0.1480,0.6967,+54.87,0.1084,0.5196,+41.12,0.2553,0.6250,+36.97,0.2557,0.6649,+40.92,527.7,2786.8,logs/mars20_mbv3_partial_m100.json

@@ -1,0 +1,7 @@
+run,correct,wrong_class,missed,background_fp
+base_m100,739,119,72,63
+ghost_m100,543,246,141,264
+mbv3_m100,485,276,169,264
+mbv3_cbam_m100,450,274,206,249
+ghost_partial_m100,666,168,96,161
+mbv3_partial_m100,669,156,105,186
