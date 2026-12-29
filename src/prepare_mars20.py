@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import http.client
 import json
 import os
 import random
@@ -34,7 +35,7 @@ def fetch(url):
             request = Request(url, headers={"User-Agent": "MARS20-data-preparation/1.0"})
             with urlopen(request, timeout=90) as response:
                 return response.read()
-        except OSError as exc:
+        except (OSError, http.client.HTTPException) as exc:
             if attempt == 3:
                 raise RuntimeError(f"Download failed ({type(exc).__name__})") from None
             time.sleep(2**attempt)
